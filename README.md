@@ -1,5 +1,17 @@
 # Gambot
 
+> [!IMPORTANT]
+> The RivalsIsland API, which Gambot relied on for Marvel Rivals
+> game data, is no longer operational. As a result, features
+> requiring live player statistics, hero information, rankings,
+> and match history are currently unavailable.
+>
+> This repository remains available to showcase the bot's
+> architecture, API integration, caching mechanisms, interactive
+> Discord commands, custom scoreboard rendering, and automated
+> testing. The documentation below reflects the bot's functionality
+> prior to the API shutdown.
+
 A Discord bot for the University of Toronto Marvel Rivals community, built with
 [discord.js](https://discord.js.org/) and the
 [RivalsIsland API](https://api.rivalsisland.com/docs).
